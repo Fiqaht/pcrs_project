@@ -1,0 +1,22 @@
+# PCRS — Git Ignore Rules
+# Files listed here will NOT be pushed to GitHub
+
+# Ignore database config (contains sensitive credentials)
+config/db.php
+
+# Ignore uploaded files folder (if file upload feature is added)
+uploads/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE/editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Ignore PHP error logs
+*.log
+error_log
